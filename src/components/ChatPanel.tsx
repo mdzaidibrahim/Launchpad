@@ -147,7 +147,6 @@ export function ChatPanel({ onScoreUpdate, currentScore }: { onScoreUpdate: (sco
 
             {showLaunchModal && (
                 <LaunchModal
-                    transcript={messages}
                     aiRecommendations={aiRecommendations}
                     onClose={() => setShowLaunchModal(false)}
                 />
