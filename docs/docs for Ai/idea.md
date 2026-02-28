@@ -32,3 +32,8 @@ The AI responds: "Excellent. Based on that statement, I am hardcoding a 6-month 
 
 
 
+
+we will use 3 different gemini api for these 3 different ai agents .
+
+
+
