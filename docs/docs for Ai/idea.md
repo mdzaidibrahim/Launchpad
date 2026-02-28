@@ -33,7 +33,8 @@ The AI responds: "Excellent. Based on that statement, I am hardcoding a 6-month 
 
 
 
-we will use 3 different gemini api for these 3 different ai agents .
+we will use 3 different gemini api for these 3 different ai agents , we should set the tones and personalised on the basis of the agent type that we are assigning the 3 genmini api to .
+
 
 
 
