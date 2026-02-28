@@ -1,0 +1,73 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+
+# ---------------------------------------------------
+# 1. DEPENDENCIES (Heavy folders downloaded by npm)
+# ---------------------------------------------------
+node_modules/
+
+# ---------------------------------------------------
+# 2. NEXT.JS BUILD FILES (Auto-generated frontend stuff)
+# ---------------------------------------------------
+.next/
+out/
+build/
+.vercel/
+
+# ---------------------------------------------------
+# 3. HARDHAT FILES (Auto-generated smart contract stuff)
+# ---------------------------------------------------
+artifacts/
+cache/
+typechain-types/
+coverage/
+coverage.json
+
+# ---------------------------------------------------
+# 4. SECRETS & API KEYS (🚨 CRITICAL: NEVER UPLOAD 🚨)
+# ---------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.pem
+
+# ---------------------------------------------------
+# 5. OS SYSTEM FILES (Junk files created by Mac/Windows)
+# ---------------------------------------------------
+.DS_Store
+Thumbs.db

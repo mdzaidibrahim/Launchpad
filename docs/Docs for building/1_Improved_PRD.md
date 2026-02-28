@@ -14,8 +14,8 @@ Based on recent research into AI agent frameworks and Next.js architectures, the
   *Rationale*: ElizaOS is powerful for asynchronous, autonomous background social agents (like Twitter bots). However, for synchronous, concurrent chat panel evaluation within a web UI, Next.js API Routes using Vercel AI SDK's `Promise.all` parallel processing pattern is significantly faster, simpler to deploy, and easier to maintain.
 - **AI Models**:
   - *The Economist*: Google Gemini API (`@google/generative-ai`)
-  - *The Auditor*: OpenAI-compatible route (NVIDIA NIM or DeepSeek V3 api)
-  - *The Degen*: Groq API (Llama-3 or Mixtral)
+  - *The Auditor*: Google Gemini API (`@google/generative-ai`)
+  - *The Degen*: Google Gemini API (`@google/generative-ai`)
 - **Smart Contracts**: Solidity ^0.8.20, tested via Hardhat layout.
 - **Storage**: `@bnb-chain/greenfield-js-sdk` for publishing immutable JSON transcripts to BNB Greenfield Testnet.
 

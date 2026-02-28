@@ -3,7 +3,7 @@
 ## 1. Technologies
 - Next.js 14 API Routes (`src/app/api/...`)
 - Vercel AI SDK (`ai` module)
-- Official SDKs: `@google/generative-ai`, `@groq/groq-sdk`, `openai` (for DeepSeek/NVIDIA compat)
+- Official SDK: `@google/generative-ai`
 
 ## 2. API Endpoints
 
@@ -30,9 +30,9 @@ This endpoint orchestrates the multi-agent panel evaluation.
 Inside the route, execute 3 parallel requests using `Promise.all`:
 1. **Economist Evaluation (Gemini)**:
    - System Prompt: Focus on supply, vesting, utilities, and tokenomics sustainability. Return a strict JSON containing `dialogue` and `approval_score`.
-2. **Auditor Evaluation (DeepSeek V3 / NVIDIA):**
+2. **Auditor Evaluation (Gemini):**
    - System Prompt: Focus on smart contract vulnerabilities, excessive dev supply, and rug-pull risks. Return strict JSON.
-3. **Degen Evaluation (Groq / Llama 3):**
+3. **Degen Evaluation (Gemini):**
    - System Prompt: Focus on meme potential, community hype, market cap, and narrative. Return strict JSON.
 
 **Response Payload:**
