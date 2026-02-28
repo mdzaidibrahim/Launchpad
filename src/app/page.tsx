@@ -36,17 +36,25 @@ export default function Home() {
     <main className="flex min-h-screen flex-col items-center justify-between p-6 max-w-6xl mx-auto h-screen">
       <header className="w-full flex justify-between items-center py-4 border-b border-gray-800">
         <div className="flex items-center gap-6">
-          <h1 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">
-            Socratic Shark Tank
-          </h1>
+          <Link href="/" className="text-xl font-black italic tracking-tighter text-white mr-4">
+            SOCRATIC<span className="text-blue-500">.🦈</span>
+          </Link>
+          <Link href="/" className="text-sm font-semibold text-blue-400">
+            Launch a Token
+          </Link>
+          <Link href="/explore" className="text-sm font-semibold text-gray-500 hover:text-white transition-colors">
+            Explore Tokens
+          </Link>
           {isRegistered && (
-            <Link href="/dashboard" className="text-gray-400 hover:text-white flex items-center text-sm font-medium transition-colors">
-              <Rocket className="w-4 h-4 mr-2" />
+            <Link href="/dashboard" className="text-gray-400 hover:text-white flex items-center text-sm font-medium transition-colors ml-4 border-l border-gray-700 pl-4">
+              <Rocket className="w-4 h-4 mr-1" />
               Founder Dashboard
             </Link>
           )}
         </div>
-        <ConnectButton />
+        <div className="flex items-center gap-4">
+          <ConnectButton />
+        </div>
       </header>
 
       {!isConnected ? (
